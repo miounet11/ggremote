@@ -1,0 +1,8 @@
+# GG Remote (GG远程) v0.4.16 Official SHA-256 Checksums
+# Verify on macOS: shasum -a 256 <file>
+# Verify on Windows: Get-FileHash <file> -Algorithm SHA256
+# Official Download Center: https://www.ggremote.com/download
+
+5ace39ae60d067f6403207fb33c70e0fd0d00600af625b988229a18a7652a896  GGRemote_0.4.16_x64-setup.exe
+7d0f4f59b3adabf685ab6815705bdf1031b1c5c344f348e301497f4f5a54b801  GGRemote_0.4.16_aarch64.dmg
+0eabb4f2c24d14613415e1abef5c868b068410dff701f7efcb301a0c1c152c37  GGRemote-android.apk
